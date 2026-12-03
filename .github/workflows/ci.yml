@@ -42,3 +42,6 @@ jobs:
         with:
           name: flutter-release-apk
           path: build/app/outputs/flutter-apk/app-release.apk
+          
+      - name: Run Unit Tests
+        run: flutter test
