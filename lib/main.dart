@@ -1,12 +1,10 @@
 import 'package:material_ui/material_ui.dart';
-
 import 'screens/todo_home_page.dart';
 
 void main() {
   runApp(const TodoApp());
 }
 
-/// Root widget for the To-Do list application.
 class TodoApp extends StatelessWidget {
   const TodoApp({super.key});
 
@@ -16,7 +14,9 @@ class TodoApp extends StatelessWidget {
       title: 'My Tasks',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.teal),
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: Colors.teal,
+        ),
       ),
       darkTheme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
